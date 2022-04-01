@@ -20,3 +20,7 @@
 # Session Facade Overview v2
 ![session_facade_v2 drawio](https://user-images.githubusercontent.com/84399387/161115997-0fb81e23-0808-4639-aa28-80fa0b506c22.png)
 
+
+# Session Facade Overview v3
+![session_facade drawio_v3 drawio](https://user-images.githubusercontent.com/84399387/161295304-33e3b686-ae34-4b4f-800e-baa75da11d3f.png)
+
