@@ -1,8 +1,11 @@
 ### Offene Fragen
 **Wo wird Invoicenumber generiert, bzw. wo wird die Laufnummer abgespeichert?**\
 **Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?**\
-Hat jeder Mitarbeiter eine Rolle? Was wenn nicht?\
-Last Search Query wieder anzeigen wirklich notwendig?\
+**Hat jeder Mitarbeiter eine Rolle? Was wenn nicht?**\
+**Last Search Query wieder anzeigen wirklich notwendig?**\
+**Password hash ohne salt ok?**\
+**Anonyme Auth ok?**\
+**Password "password" wirklich notwendig? Falls ja welche berechtigungen?**
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
