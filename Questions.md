@@ -5,7 +5,8 @@
 **Last Search Query wieder anzeigen wirklich notwendig?**\
 **Password hash ohne salt ok?**\
 **Anonyme Auth ok?**\
-**Password "password" wirklich notwendig? Falls ja welche berechtigungen?**
+**Password "password" wirklich notwendig? Falls ja welche berechtigungen?**\
+**Repository Test wie umsetzen damit nicht auf Datenbank geschrieben wird? Mocken?**
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
