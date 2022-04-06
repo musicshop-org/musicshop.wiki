@@ -1,5 +1,4 @@
 ### Offene Fragen
-**Wo wird Invoicenumber generiert, bzw. wo wird die Laufnummer abgespeichert?**\
 **Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?**\
 **Hat jeder Mitarbeiter eine Rolle? Was wenn nicht?**\
 **Last Search Query wieder anzeigen wirklich notwendig?**\
