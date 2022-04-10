@@ -14,6 +14,11 @@ Source: https://www.jetbrains.com/help/idea/tutorial-remote-debug.html
 
 **Command line arguments for remote JVM:** the VM options that the host application needs to be started with. We will use them in the other run/debug configuration. You can copy them now or get back to this field later.
 
+Example:
+
+![image](https://user-images.githubusercontent.com/50778781/162641583-4209704b-3fa5-4981-8e1c-7eb6755db9ba.png)
+
+
 4. Click Apply
 
 Now we can run the app on the server using tmux (see tmux wiki page) and the parameters we copied earlier.
