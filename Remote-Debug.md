@@ -21,7 +21,7 @@ Example:
 
 4. Click Apply
 
-Now we can run the app on the server using tmux (see tmux wiki page) and the parameters we copied earlier.
+Now we can run the app on the server using [tmux](https://github.com/musicshop-org/musicshop/wiki/Handle-Sessions-Using-Tmux-(in-FHV-VMs)) and the parameters we copied earlier.
 Example:
 ```
 java -jar -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005 remote-debug.jar
