@@ -16,7 +16,7 @@ Source: https://www.jetbrains.com/help/idea/tutorial-remote-debug.html
 
 Example:
 
-![image](https://user-images.githubusercontent.com/50778781/162641583-4209704b-3fa5-4981-8e1c-7eb6755db9ba.png)
+![image](https://user-images.githubusercontent.com/50778781/162641621-8cdb3f68-8394-41c2-825d-def81f58a246.png)
 
 
 4. Click Apply
