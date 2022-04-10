@@ -1,6 +1,7 @@
 Source: https://www.jetbrains.com/help/idea/tutorial-remote-debug.html
 
-1. Create a new Run Configuration by clicking on edit configuraitons
+1. Create a new Run Configuration by clicking on edit configurations
+
 ![image](https://user-images.githubusercontent.com/50778781/162641432-bc7bdbe1-8989-4bd4-829b-91eb56b3a124.png)
 
 2. Click on the + button and select Remote JVM Debug
