@@ -127,3 +127,53 @@ Produkte mit relevanten Mediums (CD,Vinyl) haben einen Lagerbestand. Falls diese
 Link vom Board (DevOps) an Feilhauer und Stadelwieser weiterleiten\
 Definition of Done und Definition of Ready erstellen\
 Mit implementation der Userstories beginnen
+
+## Coaching 06.04.2022
+
+**Login + roles**\
+Keine falschen Entscheidungen beim LDAP server. Session Facade; Rollenabhängige Funktionen mit dem RMIController einbinden. Session Facade genau wie es geplant und vorgesehen war.  Logout notwendig(?). Kein muss, kann aber gemacht werden.
+
+**Invoice + search products**\
+Kein Kommentar, hat alles gepasst.
+
+**Returning products**\
+Ebenfalls kein weiterer Kommentar
+
+**Customer search**\
+Kundensuche wichtiger als Umtausch. Priorität nach oben setzen.
+
+**UI vorzeigen**\
+Zwei clients starten und scenario testen. 
+Sieht gut aus und keine weiteren Anmerkungen. 
+
+###Für den nächsten Sprint:
+
+
+Brauchen Message producer
+Wird nachrichten aus dem System rss feed zusammenstellen und eintragen und an destinations schicken.
+
+Message consumer
+Beziehen die Nachrichten und werden die destination kontaktieren und sich die vorliegenden Nachrichten anzeigen (Wie E-Mail client). In Tabelle anzeigen.
+
+Wie lange werden die Nachrichten aufgehoben? Solange bis sie acknowledged werden (nicht per auto acknowledge). Müssen von user bestätigt werden.
+
+RSS-feeds könnten interessant sein. Maintenance Nachrichten sollen möglich sein.
+Der Operator kann gezielt auswählen in was für eine Destination die Nachricht gesendet wird. (Music genre z.B. „Neues Album! Neuer Künstler!“ für Fans eines genres).
+Mindestens 2 neue views. Operator view wo man die Nachrichten posted und für alle consumer die die Nachrichten (E-Mail client style) ansehen können. Abhängig von Rolle. Der Operator kann auch seine eignen Nachrichten ansehen. 
+Bestellen läuft auch über das messaging. Bestellen kann man Produkte die nicht auf Lager sind, dafür gibt es bestellen (order). Die Anzahl an Items wird per Nachricht an den Operator gegeben.
+Nachrichten lesen und löschen.
+
+Wo instanziieren wir die JRS clients? Message Producer und consumer.
+Man kanns im Client oder im Backend (server) machen.
+Wann instanziieren wir diese clients? (Diskutieren und überlegen
+Im laufe des Betriebs, wann sollen die neuen Nachrichten angezeigt werden? Notifications sollen existieren. Farblich kennzeichnen, vlt. kleine Fahne oder Ähnliches. Client muss ständig im Kontakt sein um Nachrichten zu erhalten.
+
+
+
+
+
+
+
+
+
+
