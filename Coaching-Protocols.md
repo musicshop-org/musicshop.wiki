@@ -146,7 +146,7 @@ Kundensuche wichtiger als Umtausch. Priorität nach oben setzen.
 Zwei clients starten und scenario testen. 
 Sieht gut aus und keine weiteren Anmerkungen. 
 
-###Für den nächsten Sprint:
+### Für den nächsten Sprint:
 
 
 Brauchen Message producer
