@@ -1,15 +1,28 @@
 ### Offene Fragen
 Wie Order handling? Direkt auf produkt oder bei checkout? Muss ordered product auf die Rechnung?
 ---
-**Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?**\
-**Hat jeder Mitarbeiter eine Rolle? Was wenn nicht?**\
-**Last Search Query wieder anzeigen wirklich notwendig?**\
-**Password hash ohne salt ok?**\
-**Anonyme Auth ok?**\
-**Password "password" wirklich notwendig? Falls ja welche berechtigungen?**\
-**Repository Test wie umsetzen damit nicht auf Datenbank geschrieben wird? Mocken?**
-
 ### Beantwortete Fragen 
+**Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?**\
+Eigentliche Steuerung ist im Frontend. Nur das anzeigen was die Rolle sehen darf. Im Backend muss eine Überprüfung passieren per session facade. Funktionalität muss angepasst werden je nach User Rolle. Abseits von der facade gibt es keine Überprüfung. 
+
+**Hat jeder Mitarbeiter eine Rolle? Was wenn nicht?**\
+Jeder User brauch mindestens eine Rolle wegen Sicherheitsgründen. User ohne Rollen dürfen nichts tun können (Außer suchen durchführen).
+
+**Last Search Query wieder anzeigen wirklich notwendig?**\
+Wenn es ein zu großer Aufwand ist nicht, ansonsten gerne gesehen.
+
+**Password hash ohne salt ok?**\
+Ist ok.
+
+**Anonyme Auth ok?**\
+Ebenfalls ok.
+
+**Password "password" wirklich notwendig? Falls ja welche berechtigungen?**\
+Definitiv notwendig. Master Passwort einbauen mit dem man alle Rollen hat.
+
+**Repository Test wie umsetzen damit nicht auf Datenbank geschrieben wird? Mocken?**
+Für Tests am besten mocken.
+
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
 Empfehlung JDBC ist einfacher, Remote Interface für die Kundendatenbank erstellen
 
