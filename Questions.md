@@ -1,4 +1,6 @@
 ### Offene Fragen
+Wie Order handling? Direkt auf produkt oder bei checkout? Muss ordered product auf die Rechnung?
+---
 **Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?**\
 **Hat jeder Mitarbeiter eine Rolle? Was wenn nicht?**\
 **Last Search Query wieder anzeigen wirklich notwendig?**\
