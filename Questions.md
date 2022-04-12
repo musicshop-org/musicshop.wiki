@@ -1,5 +1,7 @@
 ### Offene Fragen
-Wie Order handling? Direkt auf produkt oder bei checkout? Muss ordered product auf die Rechnung?
+**Wie Order handling? Direkt auf produkt oder bei checkout? Muss ordered product auf die Rechnung?**\
+**Haben Messages eine mindest/maximale Länge?**
+
 ---
 ### Beantwortete Fragen 
 **Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?**\
