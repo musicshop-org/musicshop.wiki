@@ -1,6 +1,6 @@
 ### Offene Fragen
 **Wie Order handling? Direkt auf produkt oder bei checkout? Muss ordered product auf die Rechnung?**\
-**Haben Messages eine mindest/maximale Länge?**
+**Haben Messages eine mindest/maximale Länge?**\
 **Soll der Name des Message Publishers angezeigt werden?**
 
 ---
