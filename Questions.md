@@ -3,6 +3,7 @@
 **Haben Messages eine mindest/maximale Länge?**\
 **Soll der Name des Message Publishers angezeigt werden?**\
 **Wie lange sollen Messages gespiechert/angezeigt werden?**\
+**Kann der Operator Topics erstellen/löschen?**
 
 ---
 ### Beantwortete Fragen 
