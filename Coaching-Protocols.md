@@ -128,6 +128,30 @@ Link vom Board (DevOps) an Feilhauer und Stadelwieser weiterleiten\
 Definition of Done und Definition of Ready erstellen\
 Mit implementation der Userstories beginnen
 
+## Coaching 30.3
+
+### Feedback zu bisherigen Arbeit
+Music search -> Suche sollte nächsten Sprint erweitert werden um die Teilstringsuche. Acceptance criteria sehr technisch ausgedrückt, normalerweise aus usersicht\
+Product Overview -> Spaltenbreite automatisch anpassen, Album infos sollten nicht in eingabefelder angezeigt werden, Anzahl feld könnte auch entfernt werden, bei add to cart direkt wieder auf suche weiterleiten\
+Display & edit cart -> eventuell clear button um shopping cart zu leeren\
+
+Eventuell empfielt es sich nach dem login eine facade bereit zu stellen\
+User loggt sich erfolgreich ein -> über factory wird eine facade bereitgestellt -> diese facade gibt an welche services er benutzen darf -> Sessionfacade\
+
+Neue Stories:\
+Login + Roles -> guter umfang ldap aufsetzten auch dabei. Acceptance criteria passend\
+Create invoice -> acceptance criterias passen, umfang ebenfalls\
+Invoice Search + Overview -> Passt gut\
+
+
+Im aktuellen sprint eventuell noch kundensuche umsetzten je nach geschwindigkeit.
+Nächster sprint geht um messaging
+
+Email Peter: peter@stadelwieser.at
+Beiden per Email Link zu DevOps schicken.
+
+Board gut gepflegt, stories gut durchdacht.
+
 ## Coaching 06.04.2022
 
 **Login + roles**\
@@ -147,7 +171,6 @@ Zwei clients starten und scenario testen.
 Sieht gut aus und keine weiteren Anmerkungen. 
 
 ### Für den nächsten Sprint:
-
 
 Brauchen Message producer
 Wird nachrichten aus dem System rss feed zusammenstellen und eintragen und an destinations schicken.
