@@ -1,8 +1,10 @@
 Used the following docker image:\
 https://hub.docker.com/r/webcenter/activemq/
+Used Version: 5.14.3
 
 Downloading docker image with:\
 `docker pull webcenter/activemq`
+
 
 Docker container setup:\
 ```
