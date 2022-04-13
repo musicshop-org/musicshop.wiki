@@ -106,3 +106,6 @@ Es muss nicht sein, dass man welche anlegen kann. Die Topics können von uns dyn
 
 **Kann eine Message in mehrere Topics gepublished werden?**\
 Kann prinzipiell so gemacht werden, ist kein großer Aufwand (z.B. über Checkboxes mehrere Topics auswählen)
+
+**Müssen Session Facade und RMI Controller getestet werden?**\
+Nein.
