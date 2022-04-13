@@ -193,25 +193,25 @@ Im laufe des Betriebs, wann sollen die neuen Nachrichten angezeigt werden? Notif
 
 ## Coaching 13.04.2022
 ### Feedback zu alten User Stories
-**Login + Roles**\
+**Login + Roles**
 - Für die Abgabe dokumentieren, welche User welche Rollen haben
 
-**Buy product and create invoice**\
+**Buy product and create invoice**
 - Invoice ID nach Kauf anzeigen lassen (speziell zum Testen)
 - Testen, wie sich das Programm verhält, wenn zwei User gleichzeitig ein Product (mit wenig Stock) kaufen
 	-> für nächste Woche Mittwoch vorbereiten und dann vorzeigen
 
-**Music Search**\
+**Music Search**
 - Stock direkt anzeigen lassen in der Tabelle, nicht erst in der Product Overview Seite
 
 ### Feedback zu neuen User Stories
-**Order Products**\
+**Order Products**
 - Auf jedem Product soll ein Order-Button hinterlegt werden, unabhängig davon, ob man das Product in den Warenkorb legen möchte oder nicht
 - Products, die nicht verfügbar sind, können auch nicht in den Warenkorb gelegt werden
 - Stock des Products wird erst nach dem Kaufen heruntergezählt; das Hinzufügen zum Warenkorb darf den Stock nicht verändern
 - Sales-Person soll bestimmen können, wie viele Products bestellt werden müssen; Operator kann dann immer noch entscheiden, ob die Menge OK ist
 
-**Subscribe/Unsubscribe to Topics**\
+**Subscribe/Unsubscribe to Topics**
 - User-Settings Seite ist zwar nice-to-have, aber wird nicht benötigt; Funktionalität (Messaging, Ordering etc.) steht im Vordergrund
 
 Sollten wir in der Lage sein, alle User Stories bereits Tage vor Sprintende fertigzustellen, könnte man weitere User Stories zu EJB hinzufügen (sollte keine große Umstellung sein)
