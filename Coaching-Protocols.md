@@ -220,3 +220,6 @@ Sollten wir in der Lage sein, alle User Stories bereits Tage vor Sprintende fert
 **Zwischenabgabe**
 - Anleitung/Anweisung mitangeben, wie man Server/Client startet (entweder auf dem Localhost oder auf der separaten Maschine)
 - Messaging sollte bei der Zwischenabgabe dabei sein
+
+**CI Pipeline**
+- Sollte in diesem Sprint erledigt werden; eventuell bei anderen Teams nachfragen, wie dies gelöst wurde
