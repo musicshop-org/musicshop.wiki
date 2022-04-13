@@ -1,10 +1,5 @@
 ### Offene Fragen
-**Wie Order handling? Muss ordered product auf die Rechnung?**\
-**Haben Messages eine mindest/maximale Länge?**\
-**Soll der Name des Message Publishers angezeigt werden?**\
-**Wie lange sollen Messages gespiechert/angezeigt werden?**\
-**Kann der Operator Topics erstellen/löschen?**\
-**Kann eine Message in mehrere Topics gepublished werden?**
+
 
 ---
 ### Beantwortete Fragen 
@@ -90,3 +85,24 @@ Nur Buttons ausblenden reicht nicht, Login wird über eine SessionFacade realisi
 
 **Login Implementation ok wenn die Funktion im aktuellen Sprint noch nicht weiter benötigt wird?**\
 Ja.
+
+**Wie Order handling? Muss ordered product auf die Rechnung?**\
+
+
+**Haben Messages eine mindest/maximale Länge?**\
+Nein, es gibt keine definierte Länge.
+
+**Soll der Name des Message Publishers angezeigt werden?**\
+Nein, muss nicht angezeigt werden.
+
+**Wie lange sollen Messages gespeichert/angezeigt werden?**\
+Der Message Producer kann die Zeit festlegen. Der Consumer sollte ebenfalls die Möglichkeit haben, über einen Button bestimmte Nachrichten entfernen zu können, damit sie beim nächsten Mal nicht mehr angezeigt werden.
+
+**Wieviele Messages sollen angezeigt werden?**\
+Alle, die sich momentan in der Queue befinden.
+
+**Kann der Operator Topics erstellen/löschen?**\
+Es muss nicht sein, dass man welche anlegen kann. Die Topics können von uns dynamisch zur Verfügung gestellt werden.
+
+**Kann eine Message in mehrere Topics gepublished werden?**\
+Kann prinzipiell so gemacht werden, ist kein großer Aufwand (z.B. über Checkboxes mehrere Topics auswählen)
