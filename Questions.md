@@ -87,7 +87,7 @@ Nur Buttons ausblenden reicht nicht, Login wird über eine SessionFacade realisi
 Ja.
 
 **Wie Order handling? Muss ordered product auf die Rechnung?**\
-
+Products können nur über die Product Overview Seite mit dem Order-Button bestellt werden. Auch wenn genügend es genügend Products gibt, können welche nachbestellt werden, unabhängig davon, ob man das Product in den Warenkorb legen möchte oder nicht. Nicht verfügbare Products können nicht zum Warenkorb hinzugefügt werden - es soll eine Fehlermeldung angezeigt.
 
 **Haben Messages eine mindest/maximale Länge?**\
 Nein, es gibt keine definierte Länge.
