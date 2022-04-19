@@ -34,3 +34,6 @@ producer.send(msg,javax.jms.DeliveryMode.PERSISTENT, javax.jms.Message.DEFAULT_P
 
 Message.DEFAULT_TIME_TO_LIVE = 0L -> Message will never expire\
 javax.jms.DeliveryMode.PERSISTENT -> Message will be persisted even when the activemq server is shut down
+
+ActiveMQ Web Console:\
+http://10.0.40.162:8161/
