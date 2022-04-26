@@ -1,5 +1,6 @@
 ### Offene Fragen
 
+How to authenticate users over rest api?
 
 ---
 ### Beantwortete Fragen 
