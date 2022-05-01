@@ -1,20 +1,20 @@
 # Anleitung zum Setuppen von Wildfly mit Hilfe dieses basic EJB Programms
 
-**Anleitung für Docker gibt es im Branch `dockerize`!**
-
-Warum überhaupt WildFly? 
-Ich habe zuvor versucht, über Payara EJB Anwendungen in IntelliJ zu deployen, nur mit bedingten Erfolg. Der Payaraserver hat sich (zumindest auf meinem System) als sehr unzuverlässig herausgestellt und nach vielen Stunden arbeit hab ich das weiterhin nicht hinbekommen.
-
-Als alternative habe ich es hier mit Wildfly probiert (in meine endlosen Rechrechen bin ich zu EJB Zeug hauptsächlich auf Wildfly Server gestoßen) und das hat relativ einwandfrei geklappt. Das initiale Setup ist etwas aufwändiger (Hauptsächlich dem geschuldet, dass wir selbst einen User anelgen müssen und ich jegliche Sicherheitsmaßnahmen für die Passwörter entfernt habe), dafür ist er schneller und IntelliJ kann auch viel besser damit. Außerdem hat man bei der Weboberfläche des Wildfly Servers das Gefühl, dass man auch im 21. Jahrhundert angekommen ist ;)
-
 ## Installation Wildfly
-
 - https://www.wildfly.org/downloads/
 - 26.1.0.Final -> JakartaEE 8.0 -> Zip
 - JAVA_HOME und Java in Path hinzufügen
 - Achtung, das ist der Schwierigste Teil der Anleitung: Ihr müsst euch jetzt entscheiden, in welchem Verzeichnis ihr den Server installiert haben wollt. Hier seid ihr selbst gefordert! Anyway, dort einfach die `.zip` Datei entpacken
 - Den `bin` Folder vom Server öffnen
 - dort `standalone.bat` ausführen (als admin)
+
+## Anpassen der Wildfly Konfiguration
+Die Datei `wildfly-26.1.0.Final\bin\standalone.conf.bat` muss bearbeitet werden, hier mussdie Größe des Heap und Metaspace erhöht werden.\
+Dazu muss diese Zeile:\
+`set "JBOSS_JAVA_SIZING=-Xms64M -Xmx512M -XX:MetaspaceSize=96M -XX:MaxMetaspaceSize=256m"`\
+mit folgenden Werten angepasst werden!\
+`set "JBOSS_JAVA_SIZING=-Xms256M -Xmx512M -XX:MetaspaceSize=256M -XX:MaxMetaspaceSize=512m"`
+
 
 ## User für WildFly Anwenden
 
@@ -75,8 +75,3 @@ Als alternative habe ich es hier mit Wildfly probiert (in meine endlosen Rechrec
   - `wildfly-ejb-client-bom`
   - `wildfly-niming-client`
   - `jboss-ejb-client`
-
-## Automatisches Deployen über Deploy-Folder
-
-`.war` Files lassen sich neben der händischen Deployment und IntelliJ auch über einen Folder deployen. Einfach die zu deployende `.war` Datei in den Folder im Serververzeichnis `standalone/deployments` ziehen und die Datei wird automatisch deployed. Wenn die Deployment abgeschlossen ist, dann erscheint einmal eine File mit dem gleichen Namen `.war.deployed`. Zum Undeployen einfach die originale `.war` File entfernen. Die `war.deployed` File wird gegen eine `.war.undeployed` File ausgetausch, die gelöscht werden muss, bevor man eine neue `.war` mit dem gleichen Namen deployed. 
-
