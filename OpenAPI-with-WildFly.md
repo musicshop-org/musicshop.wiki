@@ -18,6 +18,8 @@ Source -> Properties
 
 ![image](https://user-images.githubusercontent.com/93211011/166436531-09e5262a-e003-48b5-9db3-1114859f723d.png)
 
+`Next`
+
 Now you need to add the following three Properties\
 (Note: Press ↵ to add and ⌫ to remove them.)
 
@@ -28,4 +30,9 @@ Now you need to add the following three Properties\
 It should look like this then 
 ![image](https://user-images.githubusercontent.com/93211011/166437032-621d2f60-c576-43ca-9722-d20daf2dfba3.png)
 
+`Next`
+
 You can leave Ordinal empty :)
+
+`Finish`
+
