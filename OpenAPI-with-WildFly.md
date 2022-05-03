@@ -61,12 +61,12 @@ Now you should have an entry like in the following picture.
 <dependency>
     <groupId>io.swagger.core.v3</groupId>
     <artifactId>swagger-jaxrs2</artifactId>
-    <version>2.0.0</version>
+    <version>2.2.0</version>
 </dependency>
 <dependency>
     <groupId>io.swagger.core.v3</groupId>
     <artifactId>swagger-jaxrs2-servlet-initializer</artifactId>
-    <version>2.0.0</version>
+    <version>2.2.0</version>
 </dependency>
 ```
 
@@ -75,7 +75,7 @@ Now you should have an entry like in the following picture.
 <dependency>
     <groupId>org.webjars</groupId>
     <artifactId>swagger-ui</artifactId>
-    <version>3.23.2</version>
+    <version>4.10.3</version>
 </dependency>
 ```
 
