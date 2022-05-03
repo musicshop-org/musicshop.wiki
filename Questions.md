@@ -1,7 +1,10 @@
 ### Offene Fragen
 
 How to authenticate users over rest api?\
-REST ohne spring? (glassfish oder wildfly verwenden?)
+REST ohne spring? (glassfish oder wildfly verwenden?)\
+Dokumentation vom Code, wie ausführlich?\
+Übersicht Projektergebnisse, wie genau?\
+
 
 
 ---
