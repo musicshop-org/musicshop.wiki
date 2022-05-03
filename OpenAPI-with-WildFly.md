@@ -69,11 +69,11 @@ Now you should have an entry like in the following picture.
     `</dependency>`
 
 **Optional**
-    `<dependency>`
-        `<groupId>org.webjars</groupId>`
-        `<artifactId>swagger-ui</artifactId>`
-        `<version>3.23.2</version>`
-    `</dependency>`
+    `<dependency>
+        <groupId>org.webjars</groupId>
+        <artifactId>swagger-ui</artifactId>
+        <version>3.23.2</version>
+    </dependency>`
 
 # Viewing OpenAPI
 After setting up the above two points you can start your WildFly Remote Deployment\
