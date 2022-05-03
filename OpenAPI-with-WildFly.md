@@ -11,7 +11,7 @@ On the Homepage navigate to the tab `Configuration` then on the left tabs `Subsy
 To add configurations values you just have to clock on the **Add** button on the right side of the your view.
 ![image](https://user-images.githubusercontent.com/93211011/166436279-42730308-6231-455b-be46-e6318afaea33.png)
 
-**Add Config Source Modal**
+_**Config Source**_
 
 Name -> Enter a Name for your Configuration e.g. "OpenAPI"\
 Source -> Properties
