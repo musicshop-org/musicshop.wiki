@@ -56,6 +56,6 @@ Now you should have an entry like in the following picture.
 
 # Viewing OpenAPI
 After setting up the above two points you can start your WildFly Remote Deployment\
-Visit the link `http://localhost:8080/musicshop-1.0/api/openapi.json`\
+Visit the link `http://localhost:8080/musicshop-1.0/api/openapi.json`
 
 Enjoy the unformatted JSON ;) (non-Firefox users) 
