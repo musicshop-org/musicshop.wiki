@@ -13,8 +13,8 @@ To add configurations values you just have to clock on the **Add** button on the
 
 _**Config Source**_
 
-Name -> Enter a Name for your Configuration e.g. "OpenAPI"\
-Source -> Properties
+Name -> Enter a name for your configuration e.g. "OpenAPI"\
+Source -> Select Properties
 
 ![image](https://user-images.githubusercontent.com/93211011/166436531-09e5262a-e003-48b5-9db3-1114859f723d.png)
 
