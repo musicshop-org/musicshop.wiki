@@ -5,7 +5,7 @@ After starting the WildFly with the standalone.bat you can reach the server on `
 Now we need to do some OpenAPI configurations.
 
 ## 1. Navigate
-On the Homepage navigate to the tab `Configuration` then on the left tabs `Subsystems` -> `MicroProfile Config` then click on **View**
+On the Homepage navigate to the tab `Configuration` then on the left tabs `Subsystems` -> `MicroProfile Config` then click on **View**.
 
 ## 2. Add configuration values
 To add configurations values you just have to clock on the **Add** button on the right side of the your view.
@@ -13,8 +13,8 @@ To add configurations values you just have to clock on the **Add** button on the
 
 **Add Config Source Modal**
 
-Name -> Enter a Name for your Configuration e.g. "OpenAPI"
-Source -> Properties
+Name -> Enter a Name for your Configuration e.g. "OpenAPI"\
+Source -> Properties\
 
 ![image](https://user-images.githubusercontent.com/93211011/166436531-09e5262a-e003-48b5-9db3-1114859f723d.png)
 
