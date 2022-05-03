@@ -2,8 +2,6 @@
 
 After starting the WildFly with the standalone.bat you can reach the server on `http://localhost:9990/`.
 
-Now we need to do some OpenAPI configurations.
-
 ## 1. Navigate
 On the Homepage navigate to the tab `Configuration` then on the left tabs `Subsystems` -> `MicroProfile Config` then click on **View**.
 
@@ -22,7 +20,7 @@ Source -> Select "Properties"
 
 _**Attributes**_
 
-Now you need to add the following three Properties\
+Add the following three Properties\
 (Note: Press ↵ to add and ⌫ to remove them.)
 
 * mp.openapi.extensions.enabled=true
@@ -41,12 +39,12 @@ You can leave Ordinal empty :)
 `Finish`
 
 ## 3. Check entry
-Now you should have an entry like in the following picture.
+You should have an entry like in the following picture.
 
 ![image](https://user-images.githubusercontent.com/93211011/166437973-ec520df6-402a-481f-85be-a36fd2cdc42e.png)
 
 # Project backend dependencies
-Now we need to add the swagger dependencies.
+Now we need to add some swagger dependencies.
 
 ## Gradle
 **Mandatory**
