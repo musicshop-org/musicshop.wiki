@@ -47,12 +47,33 @@ Now you should have an entry like in the following picture.
 
 # Project backend dependencies
 
+### Gradle
 **Mandatory**
 * implementation 'io.swagger.core.v3:swagger-jaxrs2:2.0.0'
 * implementation 'io.swagger.core.v3:swagger-jaxrs2-servlet-initializer:2.0.0'
 
 **Optional**
 * implementation 'org.webjars:swagger-ui:3.23.2'
+
+### Maven
+**Mandatory**
+    <dependency>
+      <groupId>io.swagger.core.v3</groupId>
+      <artifactId>swagger-jaxrs2</artifactId>
+      <version>2.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>io.swagger.core.v3</groupId>
+      <artifactId>swagger-jaxrs2-servlet-initializer</artifactId>
+      <version>2.0.0</version>
+    </dependency>
+
+**Optional**
+    <dependency>
+        <groupId>org.webjars</groupId>
+        <artifactId>swagger-ui</artifactId>
+        <version>3.23.2</version>
+    </dependency>
 
 # Viewing OpenAPI
 After setting up the above two points you can start your WildFly Remote Deployment\
