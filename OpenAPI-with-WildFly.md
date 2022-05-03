@@ -20,6 +20,8 @@ Source -> Properties
 
 `Next`
 
+_**Attributes**_
+
 Now you need to add the following three Properties\
 (Note: Press ↵ to add and ⌫ to remove them.)
 
@@ -31,6 +33,8 @@ It should look like this then
 ![image](https://user-images.githubusercontent.com/93211011/166437032-621d2f60-c576-43ca-9722-d20daf2dfba3.png)
 
 `Next`
+
+_**Ordinal**_
 
 You can leave Ordinal empty :)
 
