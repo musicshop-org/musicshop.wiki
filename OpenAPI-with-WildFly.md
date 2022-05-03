@@ -3,4 +3,29 @@
 After starting the WildFly with the standalone.bat you can reach the server on `http://localhost:9990/`.
 
 Now we need to do some OpenAPI configurations.
-On the Homepage navigate to the tab _Runtime_
+
+### 1. Navigate
+On the Homepage navigate to the tab `Configuration` -> Subsystems -> MicroProfile Config and click on **View**
+
+### 2. Add configuration values
+To add configurations values you just have to clock on the **Add** button on the right side of the your view.
+![image](https://user-images.githubusercontent.com/93211011/166436279-42730308-6231-455b-be46-e6318afaea33.png)
+
+**Add Config Source Modal**
+
+Name -> Enter a Name for your Configuration e.g. "OpenAPI"
+Source -> Properties
+
+![image](https://user-images.githubusercontent.com/93211011/166436531-09e5262a-e003-48b5-9db3-1114859f723d.png)
+
+Now you need to add the following three Properties
+(Note: Press ↵ to add and ⌫ to remove them.)
+
+* mp.openapi.extensions.enabled=true
+* mp.openapi.extensions.path=/openapi
+* mp.openapi.extensions.servers.relative=true
+
+It should look like this then 
+![image](https://user-images.githubusercontent.com/93211011/166437032-621d2f60-c576-43ca-9722-d20daf2dfba3.png)
+
+You can leave Ordinal empty :)
