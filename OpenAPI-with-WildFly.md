@@ -49,11 +49,11 @@ Now you should have an entry like in the following picture.
 
 ### Gradle
 **Mandatory**
-* implementation 'io.swagger.core.v3:swagger-jaxrs2:2.0.0'
-* implementation 'io.swagger.core.v3:swagger-jaxrs2-servlet-initializer:2.0.0'
+* `implementation 'io.swagger.core.v3:swagger-jaxrs2:2.0.0'`
+* `implementation 'io.swagger.core.v3:swagger-jaxrs2-servlet-initializer:2.0.0'`
 
 **Optional**
-* implementation 'org.webjars:swagger-ui:3.23.2'
+* `implementation 'org.webjars:swagger-ui:3.23.2'`
 
 ### Maven
 **Mandatory**
