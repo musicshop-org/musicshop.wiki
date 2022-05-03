@@ -23,9 +23,9 @@ _**Attributes**_
 Add the following three Properties\
 (Note: Press ↵ to add and ⌫ to remove them.)
 
-* mp.openapi.extensions.enabled=true
-* mp.openapi.extensions.path=/openapi
-* mp.openapi.extensions.servers.relative=true
+* `mp.openapi.extensions.enabled=true`
+* `mp.openapi.extensions.path=/openapi`
+* `mp.openapi.extensions.servers.relative=true`
 
 It should look like this then 
 ![image](https://user-images.githubusercontent.com/93211011/166437032-621d2f60-c576-43ca-9722-d20daf2dfba3.png)
