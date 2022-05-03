@@ -12,5 +12,4 @@ Install node.js
 ## Generate Code
 `npx @openapitools/openapi-generator-cli generate -i http://localhost:8080/musicshop-1.0/api/openapi.json -g <yourLanguage> -o <destPath>`
 
-Available Languages
-see: [GeneratorList](https://openapi-generator.tech/docs/generators)
+Available Languages: [GeneratorList](https://openapi-generator.tech/docs/generators)
