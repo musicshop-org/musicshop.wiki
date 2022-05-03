@@ -44,3 +44,16 @@ You can leave Ordinal empty :)
 Now you should have an entry like in the following picture.
 
 ![image](https://user-images.githubusercontent.com/93211011/166437973-ec520df6-402a-481f-85be-a36fd2cdc42e.png)
+
+# Project backend dependencies
+
+**Mandatory**
+* implementation 'io.swagger.core.v3:swagger-jaxrs2:2.0.0'
+* implementation 'io.swagger.core.v3:swagger-jaxrs2-servlet-initializer:2.0.0'
+
+**Optional**
+* implementation 'org.webjars:swagger-ui:3.23.2'
+
+# Viewing OpenAPI
+After setting up the above two points you can start your WildFly Remote Deployment\ 
+and visit the link `http://localhost:8080/musicshop-1.0/api/openapi.json`
