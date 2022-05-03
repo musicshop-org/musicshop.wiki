@@ -55,5 +55,7 @@ Now you should have an entry like in the following picture.
 * implementation 'org.webjars:swagger-ui:3.23.2'
 
 # Viewing OpenAPI
-After setting up the above two points you can start your WildFly Remote Deployment\ 
-and visit the link `http://localhost:8080/musicshop-1.0/api/openapi.json`
+After setting up the above two points you can start your WildFly Remote Deployment\
+Visit the link `http://localhost:8080/musicshop-1.0/api/openapi.json`\
+
+Enjoy the unformatted JSON ;) (non-Firefox users) 
