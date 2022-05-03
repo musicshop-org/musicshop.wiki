@@ -1,1 +1,1 @@
-s
+# Setup OpenAPI on WildFly Server
