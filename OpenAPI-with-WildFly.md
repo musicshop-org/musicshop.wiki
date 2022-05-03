@@ -46,6 +46,7 @@ Now you should have an entry like in the following picture.
 ![image](https://user-images.githubusercontent.com/93211011/166437973-ec520df6-402a-481f-85be-a36fd2cdc42e.png)
 
 # Project backend dependencies
+Now we need to add the swagger dependencies.
 
 ## Gradle
 **Mandatory**
