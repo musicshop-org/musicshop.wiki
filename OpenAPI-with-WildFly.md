@@ -47,7 +47,7 @@ Now you should have an entry like in the following picture.
 
 # Project backend dependencies
 
-### Gradle
+## Gradle
 **Mandatory**
 * `implementation 'io.swagger.core.v3:swagger-jaxrs2:2.2.0'`
 * `implementation 'io.swagger.core.v3:swagger-jaxrs2-servlet-initializer:2.2.0'`
@@ -55,7 +55,7 @@ Now you should have an entry like in the following picture.
 **Optional**
 * `implementation 'org.webjars:swagger-ui:4.10.3'`
 
-### Maven
+## Maven
 **Mandatory**
 ```xml
 <dependency>
