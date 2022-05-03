@@ -14,11 +14,11 @@ To add configurations values you just have to clock on the **Add** button on the
 **Add Config Source Modal**
 
 Name -> Enter a Name for your Configuration e.g. "OpenAPI"\
-Source -> Properties\
+Source -> Properties
 
 ![image](https://user-images.githubusercontent.com/93211011/166436531-09e5262a-e003-48b5-9db3-1114859f723d.png)
 
-Now you need to add the following three Properties
+Now you need to add the following three Properties\
 (Note: Press ↵ to add and ⌫ to remove them.)
 
 * mp.openapi.extensions.enabled=true
