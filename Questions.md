@@ -1,12 +1,15 @@
 ### Offene Fragen
-Was passiert wenn JWT token abgelaufen?\
-Wie sicher muss jwt token secret sein?\
 
 How to authenticate users over rest api?\
 REST ohne spring? (glassfish oder wildfly verwenden?)\
 Dokumentation vom Code, wie ausführlich?\
 Übersicht Projektergebnisse, wie genau?\
+EJB Server issues?\
 
+**Login**\ 
+Zusätzlicher Login python für externe (rolle Lizenznehmer in ldap) authentisierung gleich wie bei kunden über SPA
+
+Lizenznehmer können sich nur über python client einloggen nicht über SPA, Kunden nur über SPA nicht über Python Client.
 
 
 ---
