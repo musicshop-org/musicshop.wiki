@@ -2,14 +2,15 @@
 
 How to authenticate users over rest api?\
 REST ohne spring? (glassfish oder wildfly verwenden?)\
-Dokumentation vom Code, wie ausführlich?\
-Code kommentiert sich selbst, nur übersicht über die services
+
 EJB Server issues?\
 
 **Login**\
 Zusätzlicher Login python für externe (rolle Lizenznehmer in ldap) authentisierung gleich wie bei kunden über SPA\
 Lizenznehmer können sich nur über python client einloggen nicht über SPA, Kunden nur über SPA nicht über Python Client.
 
+**Dokumentation vom Code, wie ausführlich?**\
+Code kommentiert sich selbst, nur übersicht über die services
 
 ---
 ### Beantwortete Fragen 
