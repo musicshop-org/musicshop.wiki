@@ -1,4 +1,6 @@
 ### Offene Fragen
+Was passiert wenn JWT token abgelaufen?\
+Wie sicher muss jwt token secret sein?\
 
 How to authenticate users over rest api?\
 REST ohne spring? (glassfish oder wildfly verwenden?)\
