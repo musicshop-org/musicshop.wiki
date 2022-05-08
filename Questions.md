@@ -1,11 +1,10 @@
 ### Offene Fragen
 
-How to authenticate users over rest api?\
-REST ohne spring? (glassfish oder wildfly verwenden?)\
 jwt_token secret wo speichern?\
 ablauf jwt_token was passiert?\
 automatische tests rest?\
 EJB Server issues?\
+jeder kunde nur eine playlist oder mehrere?\
 
 **Login**\
 Zusätzlicher Login python für externe (rolle Lizenznehmer in ldap) authentisierung gleich wie bei kunden über SPA\
