@@ -5,6 +5,9 @@ ablauf jwt_token was passiert?\
 automatische tests rest?\
 EJB Server issues?\
 jeder kunde nur eine playlist oder mehrere?\
+Should we do this:
+![image](https://user-images.githubusercontent.com/50778781/167656001-6ebc1375-b137-48f9-825e-f372dcbde844.png)
+or how else should we return an error code
 
 **Login**\
 Zusätzlicher Login python für externe (rolle Lizenznehmer in ldap) authentisierung gleich wie bei kunden über SPA\
