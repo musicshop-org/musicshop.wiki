@@ -1,8 +1,5 @@
 ### Offene Fragen
 
-jwt_token secret wo speichern?\
-ablauf jwt_token was passiert?\
-automatische tests rest?\
 EJB Server issues?\
 jeder kunde nur eine playlist oder mehrere?\
 Nur eine, später vielleicht als Ausbaustufe mehrere.\
@@ -19,7 +16,16 @@ Lizenznehmer können sich nur über python client einloggen nicht über SPA, Kun
 Code kommentiert sich selbst, nur übersicht über die services
 
 ---
-### Beantwortete Fragen 
+### Beantwortete Fragen
+**Wo muss das JWT gespeichert werden?**\
+So, wie wir es bisher haben, reicht es.
+
+**Was passiert nach Ablauf des JWT?**\
+Neu anmelden.
+
+**Müssen REST-Schnittstellen getestet werden?**\
+Nein, unser Python Test Client reicht.
+
 **Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?**\
 Eigentliche Steuerung ist im Frontend. Nur das anzeigen was die Rolle sehen darf. Im Backend muss eine Überprüfung passieren per session facade. Funktionalität muss angepasst werden je nach User Rolle. Abseits von der facade gibt es keine Überprüfung. 
 
