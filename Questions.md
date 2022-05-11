@@ -4,10 +4,6 @@ EJB Server issues?\
 jeder kunde nur eine playlist oder mehrere?\
 Nur eine, später vielleicht als Ausbaustufe mehrere.\
 
-Should we do this?\
-![image](https://user-images.githubusercontent.com/50778781/167656001-6ebc1375-b137-48f9-825e-f372dcbde844.png)
-or how else should we return an error code
-
 **Login**\
 Zusätzlicher Login python für externe (rolle Lizenznehmer in ldap) authentisierung gleich wie bei kunden über SPA\
 Lizenznehmer können sich nur über python client einloggen nicht über SPA, Kunden nur über SPA nicht über Python Client.
@@ -17,6 +13,9 @@ Code kommentiert sich selbst, nur übersicht über die services
 
 ---
 ### Beantwortete Fragen
+**Return-Werte der REST-Schnittstellen als JSON-Response?**\
+Ist uns überlassen.
+
 **Wo muss das JWT gespeichert werden?**\
 So, wie wir es bisher haben, reicht es.
 
