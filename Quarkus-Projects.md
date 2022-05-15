@@ -19,7 +19,7 @@ mvn quarkus:dev
 mvn quarkus:add-extension -Dextension="quarkus-smallrye-openapi"
 
 ### Access OpenAPI json
-http://<host>:<port>/q/openapi.json
+`http://<host>:<port>/q/openapi.json`
 
 ### Open Swagger UI (works only in dev mode):
 `http://<host>:<port>/q/swagger-ui/`
