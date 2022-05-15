@@ -34,7 +34,7 @@ mvn quarkus:add-extension -Dextension="quarkus-smallrye-openapi"
 quarkus.datasource.db-kind = postgresql \
 quarkus.datasource.username = <db_username> (e.g. postgres) \
 quarkus.datasource.password = <db_password> (e.g. postgres) \
-quarkus.datasource.jdbc.url = jdbc:postgresql://<host>:<port>/<db_name> (e.g jdbc:postgresql://localhost:5432/quarkus) \
+`quarkus.datasource.jdbc.url = jdbc:postgresql://<host>:<port>/<db_name> (e.g jdbc:postgresql://localhost:5432/quarkus)` \
 quarkus.hibernate-orm.database.generation=<generation-mode> (e.g. drop-and-create, update)
 
 ### Change Port in Application Properties
