@@ -25,10 +25,10 @@ http://<host>:<port>/q/openapi.json
 `http://<host>:<port>/q/swagger-ui/`
 
 ### Install Postgres Driver Dependency
-`<dependency> \
-    <groupId>io.quarkus</groupId> \
-    <artifactId>quarkus-jdbc-postgresql</artifactId> \
-</dependency>`
+`<dependency>` \
+    `<groupId>io.quarkus</groupId>` \
+    `<artifactId>quarkus-jdbc-postgresql</artifactId>` \
+`</dependency>`
 
 ### Configure Datasource in Application Properties
 quarkus.datasource.db-kind = postgresql \
