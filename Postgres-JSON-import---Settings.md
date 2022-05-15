@@ -79,3 +79,5 @@ and change the following 2 lines to the needed amount (increase buffer relative 
 max_connections = 100
 shared_buffers = 24MB
 ```
+
+after that restart the docker container to apply the new settings
