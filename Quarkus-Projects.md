@@ -1,4 +1,4 @@
-## Create Quarkus Project:
+### Create Quarkus Project
 1.) Go to https://code.quarkus.io/ \
 2.) Configure your application \
 3.) Click on generate your application \
