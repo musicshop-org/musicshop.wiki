@@ -4,7 +4,7 @@
 3.) Click on generate your application \
 4.) Download the ZIP
 
-![grafik](https://user-images.githubusercontent.com/84399387/168478980-9473c71d-4a88-4ce5-bdef-096407fb8337.png)
+![grafik](https://user-images.githubusercontent.com/84399387/168479030-a8c685e5-01a0-470b-a953-0ec471e27991.png)
 
 ### Build Application
 mvn package (generates folder target/quarkus-app)
