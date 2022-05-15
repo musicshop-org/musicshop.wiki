@@ -1,6 +1,6 @@
 ## Create Quarkus Project:
 1.) Go to https://code.quarkus.io/ \
-2.) Configure the application \
+2.) Configure yourapplication \
 3.) Click on Generate your Application \
 4.) Download the ZIP
 
