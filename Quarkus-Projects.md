@@ -1,4 +1,6 @@
 ## Create Quarkus Project:
-Go to https://code.quarkus.io/
+1.) Go to https://code.quarkus.io/
+2.) Configure the application
+3.) 
 
-![grafik](https://user-images.githubusercontent.com/84399387/168474291-62cc55c5-3885-4d71-bdfd-7b97a8c918f9.png)
+![grafik](https://user-images.githubusercontent.com/84399387/168474344-28a21f86-8933-456c-a883-a176c229b476.png)
