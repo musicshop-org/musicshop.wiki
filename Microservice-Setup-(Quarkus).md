@@ -30,6 +30,13 @@ mvn quarkus:add-extension -Dextension="quarkus-smallrye-openapi"
     `<artifactId>quarkus-jdbc-postgresql</artifactId>` \
 `</dependency>`
 
+### Install Panache
+`<dependency>`\
+   `<groupId>io.quarkus</groupId>` \
+   `<artifactId>quarkus-hibernate-orm-panache</artifactId>` \
+`</dependency>`
+
+
 ### Configure Datasource in Application Properties
 `quarkus.datasource.db-kind = postgresql` \
 `quarkus.datasource.username = <db_username> (e.g. postgres)` \
