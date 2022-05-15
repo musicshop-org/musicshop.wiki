@@ -19,10 +19,10 @@ mvn quarkus:dev
 mvn quarkus:add-extension -Dextension="quarkus-smallrye-openapi"
 
 ### Access OpenAPI json
-http://localhost:<port>/q/openapi.json
+http://<host>:<port>/q/openapi.json
 
 ### Open Swagger UI (works only in dev mode):
-http://localhost:<port>/q/swagger-ui/
+http://<host>:<port>/q/swagger-ui/
 
 ### Install Postgres Driver Dependency
 <dependency>
@@ -30,7 +30,7 @@ http://localhost:<port>/q/swagger-ui/
     <artifactId>quarkus-jdbc-postgresql</artifactId>
 </dependency>
 
-## Configure Datasource in Application Properties
+### Configure Datasource in Application Properties
 quarkus.datasource.db-kind = postgresql \
 quarkus.datasource.username = <db_username> (e.g. postgres) \
 quarkus.datasource.password = <db_password> (e.g. postgres) \
