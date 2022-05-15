@@ -71,4 +71,11 @@ INSERT INTO customer ("givenName" ,
 ```
 
 
+# Change max connection settings
+
+Inside the postgres docker container open the file ``` /var/lib/pgsql/{version_number}/data/postgresql.conf ```
+and change the following 2 lines to the needed amount (increase buffer relative max connections)
+```
+max_connections = 100
+shared_buffers = 24MB
 ```
