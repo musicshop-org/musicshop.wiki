@@ -6,34 +6,34 @@
 
 ![grafik](https://user-images.githubusercontent.com/84399387/168474344-28a21f86-8933-456c-a883-a176c229b476.png)
 
-## Build Application
+### Build Application
 mvn package (generates folder target/quarkus-app)
 
-## Run App in JVM
+### Run App in JVM
 java -jar target/quarkus-app/quarkus-run.jar
 
-## Run App in dev-mode (for live updates):
+### Run App in dev-mode (for live updates):
 mvn quarkus:dev
 
-## Install OpenAPI extension
+### Install OpenAPI extension
 mvn quarkus:add-extension -Dextension="quarkus-smallrye-openapi"
 
-## Access OpenAPI json
+### Access OpenAPI json
 http://localhost:<port>/q/openapi.json
 
-## Open Swagger UI (works only in dev mode):
+### Open Swagger UI (works only in dev mode):
 http://localhost:<port>/q/swagger-ui/
 
-## Install Postgres Driver Dependency
+### Install Postgres Driver Dependency
 <dependency>
     <groupId>io.quarkus</groupId>
     <artifactId>quarkus-jdbc-postgresql</artifactId>
 </dependency>
 
 ## Configure Datasource in Application Properties
-quarkus.datasource.db-kind = postgresql
-quarkus.datasource.username = <db_username> (e.g. postgres)
-quarkus.datasource.password = <db_password> (e.g. postgres) 
-quarkus.datasource.jdbc.url = jdbc:postgresql://<host>:<port>/<db_name> (e.g jdbc:postgresql://localhost:5432/quarkus)
+quarkus.datasource.db-kind = postgresql \
+quarkus.datasource.username = <db_username> (e.g. postgres) \
+quarkus.datasource.password = <db_password> (e.g. postgres) \
+quarkus.datasource.jdbc.url = jdbc:postgresql://<host>:<port>/<db_name> (e.g jdbc:postgresql://localhost:5432/quarkus) \
 quarkus.hibernate-orm.database.generation=<generation-mode> (e.g. drop-and-create, update)
 
