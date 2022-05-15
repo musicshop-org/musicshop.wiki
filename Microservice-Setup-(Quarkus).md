@@ -38,5 +38,5 @@ quarkus.datasource.jdbc.url = jdbc:postgresql://<host>:<port>/<db_name> (e.g jdb
 quarkus.hibernate-orm.database.generation=<generation-mode> (e.g. drop-and-create, update)
 
 ### Change Port in Application Properties
-quarkus.http.port=<port>
+`quarkus.http.port=<port>`
 
