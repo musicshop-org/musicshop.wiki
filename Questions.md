@@ -4,7 +4,7 @@ Was muss genau getestet werden? Microservices? REST? ...?\
 
 Müssen wir für die Microservices auch OpenAPI verwenden?\
 
-
+Proxy notwendig?\
 
 EJB Server issues?\
 jeder kunde nur eine playlist oder mehrere?\
