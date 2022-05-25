@@ -1,14 +1,8 @@
 ### Offene Fragen
 
 Was muss genau getestet werden? Microservices? REST? ...?\
-
-Müssen wir für die Microservices auch OpenAPI verwenden?\
-
 Proxy notwendig?\
 
-EJB Server issues?\
-jeder kunde nur eine playlist oder mehrere?\
-Nur eine, später vielleicht als Ausbaustufe mehrere.\
 
 **Login**\
 Zusätzlicher Login python für externe (rolle Lizenznehmer in ldap) authentisierung gleich wie bei kunden über SPA\
@@ -21,6 +15,12 @@ Code kommentiert sich selbst, nur übersicht über die services
 ### Beantwortete Fragen
 **Return-Werte der REST-Schnittstellen als JSON-Response?**\
 Ist uns überlassen.
+
+**Müssen wir für die Microservices auch OpenAPI verwenden?**\
+Nur OpenAPI Dokumentation der Schnittstellen wird benötigt, der Aufruf an sich kann mit fetch gemacht werden.
+
+**Jeder kunde nur eine playlist oder mehrere?**\
+Nur eine, später vielleicht als Ausbaustufe mehrere.
 
 **Wo muss das JWT gespeichert werden?**\
 So, wie wir es bisher haben, reicht es.
