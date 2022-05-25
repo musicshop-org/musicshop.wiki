@@ -1,7 +1,10 @@
 ### Offene Fragen
 
 Was muss genau getestet werden? Microservices? REST? ...?\
+Microservice nicht testen, REST nicht testen
+
 Proxy notwendig?\
+nein
 
 
 **Login**\
