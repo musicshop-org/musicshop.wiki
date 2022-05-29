@@ -81,3 +81,9 @@ shared_buffers = 512MB
 ```
 
 after that restart the docker container to apply the new settings
+
+run docker image with:\
+`sudo docker run --name postgres -e POSTGRES_DB=download_ms -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD='dbadmin!2020' -p 5432:5432 -v /data:/var/lib/postgresql/data -d postgres`
+
+connect to db inside docker container:\
+`docker run -it --rm postgres psql -U postgres -h ip-of-postgres-container`
