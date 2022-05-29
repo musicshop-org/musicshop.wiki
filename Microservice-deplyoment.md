@@ -16,3 +16,10 @@ Then run the following command to build the docker image:\
 
 Now save the image to a .tar file:\
 `docker save -o <file-name>.tar <image-name>`
+
+Now transfer tar file to Server! After transfer load the image with:\
+`docker load -i <file-name>.tar`
+
+Start a docker container with:\
+`sudo docker run --name <container-name> -p 80:9001  <image-name>`
+depending on which microservice is deployed change the port mapping from 9001 to 9000
